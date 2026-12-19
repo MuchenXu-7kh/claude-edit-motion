@@ -1,0 +1,23 @@
+{
+  "name": "claude-edit-motion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion recreation of the 30s \"小克剪辑\" Claude editing motion clip",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts ClaudeEditMotion out/claude-edit-motion.mp4",
+    "still": "remotion still src/index.ts ClaudeEditMotion out/frame.png",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/fonts": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}
