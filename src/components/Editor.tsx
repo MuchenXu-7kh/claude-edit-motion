@@ -68,11 +68,13 @@ export const TitleBar: React.FC<{T: number}> = ({T}) => {
     render.state === 'export'
       ? '导出'
       : render.state === 'rendering'
-        ? render.pct >= 0.999
-          ? '99.999%'
-          : render.pct >= 0.99
-            ? `${(render.pct * 100).toFixed(1)}%`
-            : `${Math.floor(render.pct * 100)}%`
+        ? `渲染中 ${
+            render.pct >= 0.999
+              ? '99.999%'
+              : render.pct >= 0.99
+                ? `${(render.pct * 100).toFixed(1)}%`
+                : `${Math.floor(render.pct * 100)}%`
+          }`
         : '完成 ✓';
   return (
     <div
